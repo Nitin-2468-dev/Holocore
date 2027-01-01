@@ -68,7 +68,20 @@ lenticular sheet.
 
 ![CAD](Images/cad.png)
 
-The CAD files are available on Onshape and in the repository.
+The CAD files are available on [Onshape](https://cad.onshape.com/documents/3dd2675ceee64d3421b6c999/w/8c60913f8fe54020d93550c7/e/7cfc8a3816bd49d318e6e115?explodedView=Mxj1hktNRf1FIe27b&renderMode=0&rightPanel=explodedViewPanel&uiState=6b37ec76dbfb342b86d95dfb) and in the repository.
+
+> Note " CAD IS UNDER WORK IN PROGRESS AND DETEREMINE BY experimentation "
+
+This Cad Files can be updated on the base of the Experiment.
+![image](https://cdn.hackclub.com/01a2d262-83cd-7889-ad0a-de4a652e179d/paste-1798826002675.png)
+
+
+### Assembly or Steps
+
+In 5 Steps 
+![image](https://cdn.hackclub.com/01a2d27b-93be-740b-a209-6d56a81de9dc/HoloCoreAssembly1-ezgif.com-gif-maker.gif)
+
+And PDF will be added . For the Software Check out the [This Repo](https://github.com/Nitin-2468-dev/Holocore-farmware)
 
 ### (Bill of Materials)
 
