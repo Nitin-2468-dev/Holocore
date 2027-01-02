@@ -1,6 +1,4 @@
 # CAD
-all the steps Files are in the Zip.
+all the steps Files Can be Downloaded Together 
 
-[Base](./Base_mount.zip)
-
-[Full](./Final%20Editable.zip)
+[Holocore.zip](CAD/HoloCore.zip)
